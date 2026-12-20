@@ -5,7 +5,7 @@ import java.util.List;
 
 public class Shape {
     // container of Points (e.g. ArrayList<Point>)
-    private List<Point> list = new ArrayList<>();
+    private final List<Point> list = new ArrayList<>();
 
     // addPoint(Point) - adds to the container
     public void addPoint(Point point) {
